@@ -62,7 +62,7 @@ export function normalizeCourseImageName(value: string): string {
 
 
 export async function getCourses(): Promise<Course[]> {
-  const apiUrl = process.env.TATHSCHOOL_API_URL;
+  const apiUrl = process.env.TATHSCHOOL_API_URL || "https://tath.school/api/courses";
 
   if (!apiUrl) {
     return FALLBACK_COURSES;
