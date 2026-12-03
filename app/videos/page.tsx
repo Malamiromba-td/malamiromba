@@ -15,7 +15,7 @@ export const metadata = {
 };
 
 const featuredVideo = {
-  id: "qq-CMHsjbFQ?si=ZUC9XkGZA5hKsUng",
+  id: "qq-CMHsjbFQ?si=w-wZA1ZY2xnN3DHg",
   title: "Featured video by Ibrahim Malamiromba",
 };
 
@@ -152,7 +152,7 @@ export default function VideosPage() {
           </p>
 
           <Link
-            href="https://youtube.com/@malam_iromba"
+            href="https://youtube.com/@malamirombamedia"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-2 inline-flex items-center gap-2 font-display text-xl font-bold uppercase transition-colors hover:text-[#174EA6] sm:text-2xl"
